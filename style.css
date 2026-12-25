@@ -22,3 +22,4 @@ button { background: #4f46e5; color: white; border: none; padding: 11px 18px; bo
 .done { text-decoration: line-through; color: gray; }
 footer { text-align: center; color: #666; padding: 20px; }
 @media (max-width: 600px) { form { flex-direction: column; } .task-list li { flex-direction: column; align-items: flex-start; } .filters { flex-direction: column; } }
+/* Responsive design done */
