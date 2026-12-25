@@ -24,8 +24,9 @@ button { background: #4f46e5; color: white; border: none; padding: 11px 18px; bo
   form { flex-direction: column; }
   input, select, form button { width: 100%; box-sizing: border-box; }
   .filters { flex-wrap: wrap; }
-  .task-list li { grid-template-columns: 25px 1fr auto; row-gap: 8px; }
-  .task-list li .badge { grid-column: 2; }
+  .task-list li { display: flex !important; flex-wrap: wrap; gap: 8px; align-items: center; }
+  .task-list li .title { flex: 1 1 55%; min-width: 130px; }
+  .task-list li button { padding: 6px 12px; font-size: 14px; }
 }
 .delete { background: #ef4444; }
 .done { text-decoration: line-through; color: gray; }
